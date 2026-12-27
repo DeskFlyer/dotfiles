@@ -90,7 +90,7 @@ fi
 [[ ! -f ~/.p10k.zsh ]] || source ~/.p10k.zsh
 
 # The following lines have been added by Docker Desktop to enable Docker CLI completions.
-fpath=(/Users/troy/.docker/completions $fpath)
+fpath=(~/.docker/completions $fpath)
 autoload -Uz compinit
 compinit
 # End of Docker CLI completions
