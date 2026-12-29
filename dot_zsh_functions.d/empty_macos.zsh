@@ -4,3 +4,4 @@ if [[ -n $SSH_CONNECTION ]]; then
 else
   export EDITOR="code -w"
 fi
+# Other macOS-specific content appears below
