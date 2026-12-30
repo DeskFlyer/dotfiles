@@ -9,7 +9,7 @@ alias ...='cd ../..'
 alias ....='cd ../../..'
 
 # Homebrew aliases
-alias update='brew update && brew upgrade && brew cleanup'
+# alias brewupdate='brew update && brew upgrade && brew cleanup'
 
 # Git aliases
 
